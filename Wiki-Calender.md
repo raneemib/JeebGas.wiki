@@ -62,7 +62,21 @@ Prototype : By the end of January we have finished most of the SQLite connection
 and saves all the necessary data such as account info orders and so.
 
 Update.
-Luckly we hade our prototype due delayed so we got more time to breath! and we started researching about the FIREBASE Server
+Luckliy we had our prototype due delayed so we got more time to breath! and we started researching about the FIREBASE Server
 
-## March
+## February
+
+Prototype : we kept learning and checking guides about the FIREBASE we started understanding how it all works 
+how the Database of the FIREBASE server works 
+
+Prototype : We started connecting our app with the FIREBASE server we have successfully made a connection with it
+Saving info to the database was a-bit tricky but once we had a hold of it we started working on saving all sorts of useful info from each app (the client and the driver)
+
+Office Meeting : this meeting was to show the progress to our moderator and to talk and think about what to focus on next
+which is the prototype form and video!
+
+Update. 
+Currently we are working on the prototype video and form we have sent the first draft to our moderator 
+and we got a-lot of work and changes to do hopefully we will make it 
+Video Progress : the video is almost ready all that left is to export it and upload it to YouTube.
 
