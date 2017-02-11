@@ -1,4 +1,4 @@
-# Wiki Calender
+# Wiki Calendar
 
 ## November
 
