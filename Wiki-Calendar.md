@@ -80,3 +80,5 @@ and we got a-lot of work and changes to do hopefully we will make it
 
 Video Progress : the video is almost ready all that left is to export it and upload it to YouTube.
 
+Skype Chat : Final skype meeting before submitting our prototype form + video 
+every thing is ready the form is ready all the links are ready the video was 6:20 mins we had to reduce it to avoid having it too long we ended up with a video 5:10 mins long, we know its still a-bit long but we are willing to take the risk hopefully it will pay off.
