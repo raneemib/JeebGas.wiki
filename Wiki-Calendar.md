@@ -87,7 +87,26 @@ every thing is ready the form is ready all the links are ready the video was 6:2
 
 ## March
 
+Exams : we couldnt work on the project becuase of our exams
 
-Office Meeting
+## April
 
-Skype Chats 
+Product Progress: after the exams we are starting to push the work of our apps and started designing the website on papper
+planning what do we want and what we dont want to add.
+
+Office Meeting: after the prototype we met with dr miram to talk about whats left and the managment website
+to hear if she has any ideas or things to add or remove to make sure we are on the right tracks
+
+Skype meeting: omar and i met over the skype started working on the apps and the website thinking about the future ui changes and testing the apps regularly.
+
+Product Progress: most of the features that left are well planned and we even started working on some hopfully we make it to our goal befor ramadan since it will be a very hard time for us to focus in.
+
+## May
+
+Office Meeting: we met up with dr miram again to check our progress and how the app is getting into shape what features are done and wich are in progress and we found out that we are tight with time and we need to work more hours to make it in time.
+
+Product Progress: we have finished some of the features and the database is fully ready with all the needed info saved and pulled out of it the site is starting to take shape  we researched and learned html css javascript bootstrap jason and angular.
+
+Product Progress: we decided to add a cool feature in the feedback page of taking a picture of the drivers work to show us the managment team how satisfied we are and it turned out great
+
+## June
